@@ -1,0 +1,14 @@
+{
+  "name": "expense-budget-visualizer",
+  "version": "1.0.0",
+  "description": "Client-side expense and budget visualizer",
+  "type": "module",
+  "scripts": {
+    "test": "vitest run --reporter=verbose"
+  },
+  "devDependencies": {
+    "@vitest/coverage-v8": "^2.0.0",
+    "fast-check": "^3.0.0",
+    "vitest": "^2.0.0"
+  }
+}
